@@ -1,68 +1,31 @@
-# Olá! Eu sou o Vicenzo
+# Olá, eu sou o Vicenzo
 
-Desenvolvedor em formação e estudante de Desenvolvimento de Software Multiplataforma na FATEC, com foco em Backend e desenvolvimento Full Stack. Tenho experiência prática com Python, Java, JavaScript, SQL e Git, desenvolvendo projetos acadêmicos e pessoais para aprimorar minhas habilidades em desenvolvimento de software.
+**Desenvolvedor back-end Python em formação · IA aplicada (RAG e LLMs) · Indaiatuba, SP**
 
-Atualmente, também atuo como Professor de Robótica e IoT, trabalhando com programação e tecnologia em projetos educacionais e desenvolvendo habilidades de comunicação, resolução de problemas e trabalho em equipe.
+Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba e bolsista de Iniciação Científica (PIBICT/Centro Paula Souza). Construo aplicações com IA sobre back-ends testados.
 
----
+## Construindo com IA
 
-## Habilidades Técnicas
+| Projeto | O que faz | IA nele |
+|---|---|---|
+| [PIBICT_RAG](https://github.com/WellingtonRoque/PIBICT_RAG) | Assistente que responde dúvidas de candidatos ao Vestibular Fatec usando só documentos oficiais e citando a fonte (documento e página). Em desenvolvimento. | Pipeline RAG próprio em Python, sem LangChain; embeddings locais (BGE-M3 × multilingual-E5, comparados por Recall@5 e MRR); busca híbrida com pgvector; geração com a API do Claude |
 
-**Tecnologias com as quais tenho experiência:**
+No projeto, cuido do back-end, da arquitetura e da parte experimental da pesquisa. Já pronto: ingestão de 7 documentos oficiais (95 páginas, 86 trechos) com testes em pytest. Um achado até aqui: com trechos de 400 palavras, o multilingual-E5 corta 93% deles (limite de 512 tokens), enquanto o BGE-M3 lê todos.
 
-<div align="center">
+## Outros projetos
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" />
-<img src="https://skillicons.dev/icons?i=github" width="40" />
+- **[backendCrudSpring](https://github.com/vicenzocrlo/backendCrudSpring) + [frontendCrudSpring](https://github.com/vicenzocrlo/frontendCrudSpring)**: API REST em Spring Boot + MySQL consumida por React
+- **[web_scraping_infosimples](https://github.com/vicenzocrlo/web_scraping_infosimples)**: scraper em Python do desafio técnico da Infosimples
+- **[AGIL](https://github.com/AGIL-PI-FATEC)**: gestão de estoque hospitalar (projeto integrador), no back-end e nos testes
+- **[banking_system_python](https://github.com/vicenzocrlo/banking_system_python)**: sistema bancário com POO em Python
 
-</div>
+## Stack
 
-### Atualmente aprofundando
+Python · FastAPI · PostgreSQL · pgvector · pytest · Java · Spring Boot · MySQL · JavaScript · React · Git
 
-- Desenvolvimento Backend com Java
-- Desenvolvimento de APIs e aplicações Web utilizando React
-- Bancos de dados e SQL
-- Boas práticas de desenvolvimento e versionamento com Git/GitHub
+## Agora
 
----
+- IC: fechando a comparação dos modelos de embedding; em seguida, busca híbrida e geração com o Claude
+- Aberto a estágio em back-end ou IA aplicada
 
-## Experiência Profissional
-
-### Professor de Robótica e IoT
-
-Atuação com educação tecnológica e desenvolvimento de atividades práticas envolvendo programação, robótica e ferramentas como Scratch e micro:bit.
-
-- Planejamento e condução de atividades práticas
-- Introdução à programação e lógica para diferentes faixas etárias
-- Desenvolvimento de projetos utilizando tecnologias educacionais
-- Resolução de problemas técnicos durante as atividades
-
-
-### Delivery e Operações
-
-Experiência profissional em um negócio de delivery, atuando em diferentes áreas da operação.
-
-- Atendimento e relacionamento com clientes
-- Organização e controle de estoque
-- Controle de fluxo de caixa
-- Criação e gerenciamento de planilhas
-- Organização de pedidos e operações
-- Trabalho sob pressão e resolução de problemas
-
-Essa experiência contribuiu para o desenvolvimento de organização, responsabilidade, comunicação e visão prática de processos.
-
-## Conecte-se comigo
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vicenzocrlo)
-[![Gmail](https://img.shields.io/badge/Gmail-111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vicenzocirilo@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicenzo-cirilo/)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/vicenzo-cirilo/)
