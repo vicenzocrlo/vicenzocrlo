@@ -1,31 +1,49 @@
-# Olá, eu sou o Vicenzo
+# Vicenzo Cirilo
 
-**Desenvolvedor back-end Python em formação · IA aplicada (RAG e LLMs) · Indaiatuba, SP**
+Desenvolvedor back-end em formação. Escrevo APIs e pipelines de dados em Python e Java, com testes desde o primeiro commit.
 
-Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba e bolsista de Iniciação Científica (PIBICT/Centro Paula Souza). Construo aplicações com IA sobre back-ends testados.
+Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba · Indaiatuba, SP · aberto a estágio em back-end
 
-## Construindo com IA
+## O que estou fazendo
 
-| Projeto | O que faz | IA nele |
+- **Iniciação Científica (PIBICT/Centro Paula Souza), desde out/2026.** Desenvolvo o back-end e a arquitetura de um assistente que responde dúvidas sobre o Vestibular Fatec com base em documentos oficiais, citando a fonte. Defini a stack, escrevi a ingestão dos PDFs (7 documentos, 95 páginas, 86 trechos, coberta por testes em pytest) e conduzo a comparação de modelos de embedding. [Repositório](https://github.com/WellingtonRoque/PIBICT_RAG)
+- **Professor de Robótica e IoT na IoT Education, desde jul/2026.** Ensino programação no Ensino Fundamental, o que me treina a explicar ideias técnicas de forma simples.
+
+## Projetos
+
+| Projeto | O que eu fiz | Stack |
 |---|---|---|
-| [PIBICT_RAG](https://github.com/WellingtonRoque/PIBICT_RAG) | Assistente que responde dúvidas de candidatos ao Vestibular Fatec usando só documentos oficiais e citando a fonte (documento e página). Em desenvolvimento. | Pipeline RAG próprio em Python, sem LangChain; embeddings locais (BGE-M3 × multilingual-E5, comparados por Recall@5 e MRR); busca híbrida com pgvector; geração com a API do Claude |
+| [Assistente do Vestibular Fatec](https://github.com/WellingtonRoque/PIBICT_RAG) | Back-end, arquitetura e experimentos (em desenvolvimento) | Python, PostgreSQL, FastAPI, pytest |
+| [back-end-AGIL](https://github.com/AGIL-PI-FATEC/back-end-AGIL) | Back-end e testes de um sistema de estoque hospitalar (projeto integrador) | Java, MySQL |
+| [backendCrudSpring](https://github.com/vicenzocrlo/backendCrudSpring) + [frontendCrudSpring](https://github.com/vicenzocrlo/frontendCrudSpring) | API REST com CRUD completo e o front que a consome | Spring Boot, MySQL, React |
+| [web_scraping_infosimples](https://github.com/vicenzocrlo/web_scraping_infosimples) | Scraper que gera JSON estruturado, feito para um desafio técnico | Python, Requests, BeautifulSoup |
 
-No projeto, cuido do back-end, da arquitetura e da parte experimental da pesquisa. Já pronto: ingestão de 7 documentos oficiais (95 páginas, 86 trechos) com testes em pytest. Um achado até aqui: com trechos de 400 palavras, o multilingual-E5 corta 93% deles (limite de 512 tokens), enquanto o BGE-M3 lê todos.
+## Como eu trabalho
 
-## Outros projetos
+- Testes automatizados desde a primeira etapa
+- Decisões e problemas registrados em um diário de desenvolvimento a cada etapa
+- Git com branches por etapa e Pull Requests
 
-- **[backendCrudSpring](https://github.com/vicenzocrlo/backendCrudSpring) + [frontendCrudSpring](https://github.com/vicenzocrlo/frontendCrudSpring)**: API REST em Spring Boot + MySQL consumida por React
-- **[web_scraping_infosimples](https://github.com/vicenzocrlo/web_scraping_infosimples)**: scraper em Python do desafio técnico da Infosimples
-- **[AGIL](https://github.com/AGIL-PI-FATEC)**: gestão de estoque hospitalar (projeto integrador), no back-end e nos testes
-- **[banking_system_python](https://github.com/vicenzocrlo/banking_system_python)**: sistema bancário com POO em Python
+## Ferramentas
 
-## Stack
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="30" alt="Python" title="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="30" alt="Java" title="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI" title="FastAPI" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="30" alt="Spring Boot" title="Spring Boot" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="30" alt="React" title="React" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="30" alt="Vite" title="Vite" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="30" alt="Supabase" title="Supabase" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="30" alt="pytest" title="pytest" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="30" alt="HTML5" title="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="30" alt="CSS3" title="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
+<img src="https://skillicons.dev/icons?i=github" height="30" alt="GitHub" title="GitHub" />
+</p>
 
-Python · FastAPI · PostgreSQL · pgvector · pytest · Java · Spring Boot · MySQL · JavaScript · React · Git
+## Contato
 
-## Agora
-
-- IC: fechando a comparação dos modelos de embedding; em seguida, busca híbrida e geração com o Claude
-- Aberto a estágio em back-end ou IA aplicada
-
-[LinkedIn](https://www.linkedin.com/in/vicenzo-cirilo/)
+[LinkedIn](https://www.linkedin.com/in/vicenzo-cirilo/) · [vicenzocirilo@gmail.com](mailto:vicenzocirilo@gmail.com)
