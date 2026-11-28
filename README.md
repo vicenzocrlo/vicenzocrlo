@@ -2,7 +2,7 @@
 
 Desenvolvedor back-end em formação. Escrevo APIs e pipelines de dados em Python e Java, com testes desde o primeiro commit.
 
-Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba · Indaiatuba, SP · aberto a estágio em back-end
+Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba · Itupeva, SP · inglês avançado · aberto a estágio em back-end
 
 ## O que estou fazendo
 
