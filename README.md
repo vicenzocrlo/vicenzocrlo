@@ -6,14 +6,14 @@ Estudante de Desenvolvimento de Software Multiplataforma na Fatec Indaiatuba · 
 
 ## O que estou fazendo
 
-- **Iniciação Científica (PIBICT/Centro Paula Souza), desde out/2026.** Desenvolvo o back-end e a arquitetura de um assistente que responde dúvidas sobre o Vestibular Fatec com base em documentos oficiais, citando a fonte. Defini a stack, escrevi a ingestão dos PDFs (7 documentos, 95 páginas, 86 trechos, coberta por testes em pytest) e conduzo a comparação de modelos de embedding. [Repositório](https://github.com/WellingtonRoque/PIBICT_RAG)
+- **Iniciação Científica (PIBICT/CEETEPS – Centro Paula Souza), desde out/2026.** Desenvolvo de ponta a ponta um assistente com arquitetura RAG para o Vestibular da Fatec Indaiatuba, que responde às dúvidas dos candidatos usando só documentos oficiais e mostra o documento e o trecho usados em cada resposta. A pesquisa também compara essa abordagem com um LLM usado sozinho. Já entreguei a ingestão dos documentos (7 documentos, 95 páginas, 86 trechos, com testes em pytest) e conduzo a comparação de modelos de embedding. [Repositório](https://github.com/WellingtonRoque/PIBICT_RAG)
 - **Professor de Robótica e IoT na IoT Education, desde jul/2026.** Ensino programação no Ensino Fundamental, o que me treina a explicar ideias técnicas de forma simples.
 
 ## Projetos
 
 | Projeto | O que eu fiz | Stack |
 |---|---|---|
-| [Assistente do Vestibular Fatec](https://github.com/WellingtonRoque/PIBICT_RAG) | Back-end, arquitetura e experimentos (em desenvolvimento) | Python, PostgreSQL, FastAPI, pytest |
+| [Assistente do Vestibular Fatec](https://github.com/WellingtonRoque/PIBICT_RAG) | Desenvolvimento de ponta a ponta e avaliação experimental (em desenvolvimento) | Python, PostgreSQL, FastAPI, React, pytest |
 | [back-end-AGIL](https://github.com/AGIL-PI-FATEC/back-end-AGIL) | Back-end e testes de um sistema de estoque hospitalar (projeto integrador) | Java, MySQL |
 | [backendCrudSpring](https://github.com/vicenzocrlo/backendCrudSpring) + [frontendCrudSpring](https://github.com/vicenzocrlo/frontendCrudSpring) | API REST com CRUD completo e o front que a consome | Spring Boot, MySQL, React |
 | [web_scraping_infosimples](https://github.com/vicenzocrlo/web_scraping_infosimples) | Scraper que gera JSON estruturado, feito para um desafio técnico | Python, Requests, BeautifulSoup |
